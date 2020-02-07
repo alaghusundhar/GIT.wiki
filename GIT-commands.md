@@ -1,7 +1,7 @@
 
 Create New Branch in the Local:
 
-git branch <BranchName>
+git branch (BranchName)
 
 Pull the code from the GIT:
 
@@ -20,8 +20,8 @@ git add <filename>
 
 Pushing the code for first time:
 
-git push --set-upstream origin <BranchName>
+git push --set-upstream origin (BranchName)
 
 Checkout the Code from GIT:
 
-git checkout <BranchName>
+git checkout (BranchName)
