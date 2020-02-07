@@ -5,11 +5,11 @@ git branch (BranchName)
 
 Pull the code from the GIT:
 
-git pull
+git pull (BranchName)
 
 Clone the Repository to the local:
 
-git clone <repositoryurl>
+git clone (repositoryurl)
 
 Commit the Code:
 git commit -am "Initial commit";
